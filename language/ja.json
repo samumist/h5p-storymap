@@ -1,0 +1,111 @@
+{
+  "semantics": [
+    {
+      "label": "エディター",
+      "fields": [
+        {
+          "label": "ウェイポイント",
+          "entity": "ウェイポイント",
+          "field": {
+            "label": "ウェイポイント",
+            "fields": [
+              { "label": "ID" },
+              { "label": "緯度" },
+              { "label": "経度" },
+              { "label": "タイトル" },
+              {
+                "label": "コンテンツ",
+                "entity": "コンテンツ",
+                "widgets": [
+                  { "label": "デフォルト" }
+                ],
+                "field": {
+                  "label": "コンテンツ",
+                  "fields": [
+                    { "label": "コンテンツ項目" },
+                    { "label": "ダミー" }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "label": "デフォルトのズームレベル"
+        }
+      ]
+    },
+    {
+      "label": "表示設定",
+      "fields": [
+        {
+          "label": "マップスタイル",
+          "description": "高德地図(Amap)のタイルは中国本土での利用に最適です。ウェイポイントの座標はWGS-84を前提としており、Amapスタイルを選択した場合のみGCJ-02に変換されます。",
+          "options": [
+            { "label": "National Geographic World Map" },
+            { "label": "OpenStreetMap" },
+            { "label": "OpenStreetMap (ラベルなし)" },
+            { "label": "OpenTopoMap" },
+            { "label": "Physical Map (ラベルなし)" },
+            { "label": "Topographic Map" },
+            { "label": "高德地図 (ベクター)" },
+            { "label": "高德地図 (衛星)" }
+          ]
+        },
+        { "label": "ダミー" }
+      ]
+    },
+    {
+      "label": "動作設定",
+      "fields": [
+        {
+          "label": "ウェイポイント間のパスを表示",
+          "description": "注意:この設定に関わらず、エディター内ではパスが表示されます。"
+        },
+        {
+          "label": "ミニマップの使用を許可"
+        }
+      ]
+    },
+    {
+      "label": "アクセシビリティテキスト",
+      "fields": [
+        { "label": "ツールバー", "default": "ツールバー" },
+        { "label": "前のウェイポイントへ", "default": "前のウェイポイントへ移動" },
+        { "label": "前のウェイポイントへ (無効)", "default": "前のウェイポイントへ移動 (無効)" },
+        { "label": "次のウェイポイントへ", "default": "次のウェイポイントへ移動" },
+        { "label": "次のウェイポイントへ (無効)", "default": "次のウェイポイントへ移動 (無効)" },
+        { "label": "マップをリセット", "default": "マップをリセット" },
+        { "label": "ミニマップを非表示", "default": "ミニマップを非表示" },
+        { "label": "ミニマップを表示", "default": "ミニマップを表示" },
+        { "label": "フルスクリーンに入る", "default": "フルスクリーンモードに入る" },
+        { "label": "フルスクリーン終了", "default": "フルスクリーンモードを終了" },
+        { "label": "マップ操作の説明", "default": "マップ。矢印キーで移動、+/-キーでズーム、Tabキーでウェイポイントを選択します。" },
+        { "label": "ズームイン", "default": "ズームイン" },
+        { "label": "ズームアウト", "default": "ズームアウト" },
+        { "label": "進捗インジケーター", "default": "ウェイポイントの進捗" },
+        { "label": "コンテンツを開く", "description": "@title はプレースホルダーであり、対応するウェイポイントのタイトルに置き換えられます。", "default": "コンテンツ「@title」を開く" },
+        { "label": "コンテンツが開かれました", "description": "@title はプレースホルダーであり、対応するウェイポイントのタイトルに置き換えられます。", "default": "コンテンツ「@title」が開かれました。" }
+      ]
+    }
+  ],
+  "libraryStrings": {
+    "l10n.unnamedWaypoint": "名称未設定のウェイポイント",
+    "a11y.navigationBar": "ツールバー",
+    "a11y.buttonPreviousContent": "前のウェイポイントへ移動",
+    "a11y.buttonPreviousContentDisabled": "前のウェイポイントへ移動 (無効)",
+    "a11y.buttonNextContent": "次のウェイポイントへ移動",
+    "a11y.buttonNextContentDisabled": "次のウェイポイントへ移動 (無効)",
+    "a11y.buttonResetActive": "マップをリセット",
+    "a11y.buttonMiniMapActive": "ミニマップを非表示",
+    "a11y.buttonMiniMapInactive": "ミニマップを表示",
+    "a11y.enterFullscreen": "フルスクリーンモードに入る",
+    "a11y.exitFullscreen": "フルスクリーンモードを終了",
+    "a11y.mapInstructions": "マップ。矢印キーで移動、+/-キーでズーム、Tabキーでウェイポイントを選択します。",
+    "a11y.buttonZoomIn": "ズームイン",
+    "a11y.buttonZoomOut": "ズームアウト",
+    "a11y.progressIndicator": "ウェイポイントの進捗",
+    "a11y.openContent": "コンテンツ「@title」を開く",
+    "a11y.openedContent": "コンテンツ「@title」が開かれました。"
+  }
+}

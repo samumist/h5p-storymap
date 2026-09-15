@@ -1,0 +1,111 @@
+{
+  "semantics": [
+    {
+      "label": "편집기",
+      "fields": [
+        {
+          "label": "경유지",
+          "entity": "경유지",
+          "field": {
+            "label": "경유지",
+            "fields": [
+              { "label": "ID" },
+              { "label": "위도" },
+              { "label": "경도" },
+              { "label": "제목" },
+              {
+                "label": "콘텐츠",
+                "entity": "콘텐츠",
+                "widgets": [
+                  { "label": "기본" }
+                ],
+                "field": {
+                  "label": "콘텐츠",
+                  "fields": [
+                    { "label": "콘텐츠 아이템" },
+                    { "label": "더미" }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "label": "기본 확대 수준"
+        }
+      ]
+    },
+    {
+      "label": "표시 설정",
+      "fields": [
+        {
+          "label": "지도 스타일",
+          "description": "Amap(고덕지도) 타일은 중국 본토에서 가장 잘 작동합니다. 경유지 좌표는 WGS-84로 가정하며, Amap 스타일을 선택할 때만 GCJ-02로 변환됩니다.",
+          "options": [
+            { "label": "National Geographic World Map" },
+            { "label": "OpenStreetMap" },
+            { "label": "OpenStreetMap (라벨 없음)" },
+            { "label": "OpenTopoMap" },
+            { "label": "Physical Map (라벨 없음)" },
+            { "label": "Topographic Map" },
+            { "label": "고덕지도 (벡터)" },
+            { "label": "고덕지도 (위성)" }
+          ]
+        },
+        { "label": "더미" }
+      ]
+    },
+    {
+      "label": "동작 설정",
+      "fields": [
+        {
+          "label": "경유지 사이의 경로 표시",
+          "description": "참고:이 설정과 관계없이 편집기 내에서는 경로가 표시됩니다."
+        },
+        {
+          "label": "미니 지도 사용 허용"
+        }
+      ]
+    },
+    {
+      "label": "접근성 텍스트",
+      "fields": [
+        { "label": "도구 모음", "default": "도구 모음" },
+        { "label": "이전 경유지로 이동", "default": "이전 경유지로 이동" },
+        { "label": "이전 경유지로 이동 (비활성)", "default": "이전 경유지로 이동 (비활성)" },
+        { "label": "다음 경유지로 이동", "default": "다음 경유지로 이동" },
+        { "label": "다음 경유지로 이동 (비활성)", "default": "다음 경유지로 이동 (비활성)" },
+        { "label": "지도 재설정", "default": "지도 재설정" },
+        { "label": "미니 지도 숨기기", "default": "미니 지도 숨기기" },
+        { "label": "미니 지도 표시", "default": "미니 지도 표시" },
+        { "label": "전체 화면 진입", "default": "전체 화면 모드로 진입" },
+        { "label": "전체 화면 종료", "default": "전체 화면 모드 종료" },
+        { "label": "지도 사용 안내", "default": "지도. 방향키로 이동, +/-키로 확대/축소, Tab키로 경유지를 선택하세요." },
+        { "label": "확대", "default": "확대" },
+        { "label": "축소", "default": "축소" },
+        { "label": "진행률 표시기", "default": "경유지 진행률" },
+        { "label": "콘텐츠 열기", "description": "@title은 자리 표시자이며 해당 경유지의 제목으로 대체됩니다.", "default": "콘텐츠 \"@title\" 열기" },
+        { "label": "콘텐츠 열림", "description": "@title은 자리 표시자이며 해당 경유지의 제목으로 대체됩니다.", "default": "콘텐츠 \"@title\"이(가) 열렸습니다." }
+      ]
+    }
+  ],
+  "libraryStrings": {
+    "l10n.unnamedWaypoint": "이름 없는 경유지",
+    "a11y.navigationBar": "도구 모음",
+    "a11y.buttonPreviousContent": "이전 경유지로 이동",
+    "a11y.buttonPreviousContentDisabled": "이전 경유지로 이동 (비활성)",
+    "a11y.buttonNextContent": "다음 경유지로 이동",
+    "a11y.buttonNextContentDisabled": "다음 경유지로 이동 (비활성)",
+    "a11y.buttonResetActive": "지도 재설정",
+    "a11y.buttonMiniMapActive": "미니 지도 숨기기",
+    "a11y.buttonMiniMapInactive": "미니 지도 표시",
+    "a11y.enterFullscreen": "전체 화면 모드로 진입",
+    "a11y.exitFullscreen": "전체 화면 모드 종료",
+    "a11y.mapInstructions": "지도. 방향키로 이동, +/-키로 확대/축소, Tab키로 경유지를 선택하세요.",
+    "a11y.buttonZoomIn": "확대",
+    "a11y.buttonZoomOut": "축소",
+    "a11y.progressIndicator": "경유지 진행률",
+    "a11y.openContent": "콘텐츠 \"@title\" 열기",
+    "a11y.openedContent": "콘텐츠 \"@title\"이(가) 열렸습니다."
+  }
+}

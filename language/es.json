@@ -1,0 +1,111 @@
+{
+  "semantics": [
+    {
+      "label": "Editor",
+      "fields": [
+        {
+          "label": "Puntos de ruta",
+          "entity": "Punto de ruta",
+          "field": {
+            "label": "Punto de ruta",
+            "fields": [
+              { "label": "Identificador" },
+              { "label": "Latitud" },
+              { "label": "Longitud" },
+              { "label": "Título" },
+              {
+                "label": "Contenidos",
+                "entity": "Contenido",
+                "widgets": [
+                  { "label": "Predeterminado" }
+                ],
+                "field": {
+                  "label": "Contenido",
+                  "fields": [
+                    { "label": "Elemento de contenido" },
+                    { "label": "ficticio" }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "label": "Nivel de zoom predeterminado"
+        }
+      ]
+    },
+    {
+      "label": "Ajustes visuales",
+      "fields": [
+        {
+          "label": "Estilo de mapa",
+          "description": "Los mosaicos de Amap (高德地图) funcionan mejor en China continental. Se asume que las coordenadas de los puntos de ruta están en WGS-84 y solo se convertirán a GCJ-02 cuando se elija un estilo Amap.",
+          "options": [
+            { "label": "National Geographic World Map" },
+            { "label": "OpenStreetMap" },
+            { "label": "OpenStreetMap (sin etiquetas)" },
+            { "label": "OpenTopoMap" },
+            { "label": "Physical Map (sin etiquetas)" },
+            { "label": "Topographic Map" },
+            { "label": "高德地图 (vectorial)" },
+            { "label": "高德地图 (satélite)" }
+          ]
+        },
+        { "label": "ficticio" }
+      ]
+    },
+    {
+      "label": "Ajustes de comportamiento",
+      "fields": [
+        {
+          "label": "Mostrar al usuario los caminos entre puntos de ruta",
+          "description": "Nota: los caminos seguirán apareciendo en el editor independientemente de este ajuste."
+        },
+        {
+          "label": "El usuario puede usar el minimapa"
+        }
+      ]
+    },
+    {
+      "label": "Textos de accesibilidad",
+      "fields": [
+        { "label": "Barra de herramientas", "default": "Barra de herramientas." },
+        { "label": "Ir al punto de ruta anterior", "default": "Ir al punto de ruta anterior" },
+        { "label": "Ir al punto de ruta anterior (deshabilitado)", "default": "Ir al punto de ruta anterior (deshabilitado)" },
+        { "label": "Ir al punto de ruta siguiente", "default": "Ir al punto de ruta siguiente" },
+        { "label": "Ir al punto de ruta siguiente (deshabilitado)", "default": "Ir al punto de ruta siguiente (deshabilitado)" },
+        { "label": "Restablecer mapa", "default": "Restablecer mapa" },
+        { "label": "Ocultar minimapa", "default": "Ocultar minimapa" },
+        { "label": "Mostrar minimapa", "default": "Mostrar minimapa" },
+        { "label": "Entrar en pantalla completa", "default": "Entrar en modo pantalla completa" },
+        { "label": "Salir de pantalla completa", "default": "Salir del modo pantalla completa" },
+        { "label": "Instrucciones del mapa", "default": "Mapa. Usa las flechas para moverte, las teclas + y - para acercar y alejar, y la tecla Tab para seleccionar puntos de ruta." },
+        { "label": "Acercar", "default": "Acercar" },
+        { "label": "Alejar", "default": "Alejar" },
+        { "label": "Indicador de progreso", "default": "Progreso de los puntos de ruta" },
+        { "label": "Abrir contenido", "description": "@title es un marcador de posición y se sustituirá por el título del punto de ruta correspondiente.", "default": "Abrir el contenido «@title»" },
+        { "label": "Contenido abierto", "description": "@title es un marcador de posición y se sustituirá por el título del punto de ruta correspondiente.", "default": "Se abrió el contenido «@title»." }
+      ]
+    }
+  ],
+  "libraryStrings": {
+    "l10n.unnamedWaypoint": "Punto de ruta sin nombre",
+    "a11y.navigationBar": "Barra de herramientas",
+    "a11y.buttonPreviousContent": "Ir al punto de ruta anterior",
+    "a11y.buttonPreviousContentDisabled": "Ir al punto de ruta anterior (deshabilitado)",
+    "a11y.buttonNextContent": "Ir al punto de ruta siguiente",
+    "a11y.buttonNextContentDisabled": "Ir al punto de ruta siguiente (deshabilitado)",
+    "a11y.buttonResetActive": "Restablecer mapa",
+    "a11y.buttonMiniMapActive": "Ocultar minimapa",
+    "a11y.buttonMiniMapInactive": "Mostrar minimapa",
+    "a11y.enterFullscreen": "Entrar en modo pantalla completa",
+    "a11y.exitFullscreen": "Salir del modo pantalla completa",
+    "a11y.mapInstructions": "Mapa. Usa las flechas para moverte, las teclas + y - para acercar y alejar, y la tecla Tab para seleccionar puntos de ruta.",
+    "a11y.buttonZoomIn": "Acercar",
+    "a11y.buttonZoomOut": "Alejar",
+    "a11y.progressIndicator": "Progreso de los puntos de ruta",
+    "a11y.openContent": "Abrir el contenido «@title»",
+    "a11y.openedContent": "Se abrió el contenido «@title»."
+  }
+}

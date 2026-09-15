@@ -1,0 +1,111 @@
+{
+  "semantics": [
+    {
+      "label": "Éditeur",
+      "fields": [
+        {
+          "label": "Points de passage",
+          "entity": "Point de passage",
+          "field": {
+            "label": "Point de passage",
+            "fields": [
+              { "label": "Identifiant" },
+              { "label": "Latitude" },
+              { "label": "Longitude" },
+              { "label": "Titre" },
+              {
+                "label": "Contenus",
+                "entity": "Contenu",
+                "widgets": [
+                  { "label": "Par défaut" }
+                ],
+                "field": {
+                  "label": "Contenu",
+                  "fields": [
+                    { "label": "Élément de contenu" },
+                    { "label": "factice" }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "label": "Niveau de zoom par défaut"
+        }
+      ]
+    },
+    {
+      "label": "Paramètres visuels",
+      "fields": [
+        {
+          "label": "Style de carte",
+          "description": "Les tuiles Amap (高德地图) fonctionnent mieux en Chine continentale. Les coordonnées des points de passage sont supposées être en WGS-84 et seront converties en GCJ-02 uniquement lorsqu'un style Amap est choisi.",
+          "options": [
+            { "label": "National Geographic World Map" },
+            { "label": "OpenStreetMap" },
+            { "label": "OpenStreetMap (sans étiquettes)" },
+            { "label": "OpenTopoMap" },
+            { "label": "Physical Map (sans étiquettes)" },
+            { "label": "Topographic Map" },
+            { "label": "高德地图 (vecteur)" },
+            { "label": "高德地图 (satellite)" }
+          ]
+        },
+        { "label": "factice" }
+      ]
+    },
+    {
+      "label": "Paramètres de comportement",
+      "fields": [
+        {
+          "label": "Afficher les chemins entre les points de passage à l'utilisateur",
+          "description": "Remarque : les chemins seront toujours visibles dans l'éditeur, quel que soit ce réglage."
+        },
+        {
+          "label": "L'utilisateur peut utiliser la mini-carte"
+        }
+      ]
+    },
+    {
+      "label": "Textes d'accessibilité",
+      "fields": [
+        { "label": "Barre d'outils", "default": "Barre d'outils." },
+        { "label": "Aller au point de passage précédent", "default": "Aller au point de passage précédent" },
+        { "label": "Aller au point de passage précédent (désactivé)", "default": "Aller au point de passage précédent (désactivé)" },
+        { "label": "Aller au point de passage suivant", "default": "Aller au point de passage suivant" },
+        { "label": "Aller au point de passage suivant (désactivé)", "default": "Aller au point de passage suivant (désactivé)" },
+        { "label": "Réinitialiser la carte", "default": "Réinitialiser la carte" },
+        { "label": "Masquer la mini-carte", "default": "Masquer la mini-carte" },
+        { "label": "Afficher la mini-carte", "default": "Afficher la mini-carte" },
+        { "label": "Passer en plein écran", "default": "Passer en mode plein écran" },
+        { "label": "Quitter le plein écran", "default": "Quitter le mode plein écran" },
+        { "label": "Instructions de la carte", "default": "Carte. Utilisez les flèches pour vous déplacer, les touches + et - pour zoomer, et la touche Tab pour sélectionner les points de passage." },
+        { "label": "Zoomer", "default": "Zoomer" },
+        { "label": "Dézoomer", "default": "Dézoomer" },
+        { "label": "Indicateur de progression", "default": "Progression des points de passage" },
+        { "label": "Ouvrir le contenu", "description": "@title est un espace réservé et sera remplacé par le titre du point de passage correspondant.", "default": "Ouvrir le contenu « @title »" },
+        { "label": "Contenu ouvert", "description": "@title est un espace réservé et sera remplacé par le titre du point de passage correspondant.", "default": "Le contenu « @title » a été ouvert." }
+      ]
+    }
+  ],
+  "libraryStrings": {
+    "l10n.unnamedWaypoint": "Point de passage sans nom",
+    "a11y.navigationBar": "Barre d'outils",
+    "a11y.buttonPreviousContent": "Aller au point de passage précédent",
+    "a11y.buttonPreviousContentDisabled": "Aller au point de passage précédent (désactivé)",
+    "a11y.buttonNextContent": "Aller au point de passage suivant",
+    "a11y.buttonNextContentDisabled": "Aller au point de passage suivant (désactivé)",
+    "a11y.buttonResetActive": "Réinitialiser la carte",
+    "a11y.buttonMiniMapActive": "Masquer la mini-carte",
+    "a11y.buttonMiniMapInactive": "Afficher la mini-carte",
+    "a11y.enterFullscreen": "Passer en mode plein écran",
+    "a11y.exitFullscreen": "Quitter le mode plein écran",
+    "a11y.mapInstructions": "Carte. Utilisez les flèches pour vous déplacer, les touches + et - pour zoomer, et la touche Tab pour sélectionner les points de passage.",
+    "a11y.buttonZoomIn": "Zoomer",
+    "a11y.buttonZoomOut": "Dézoomer",
+    "a11y.progressIndicator": "Progression des points de passage",
+    "a11y.openContent": "Ouvrir le contenu « @title »",
+    "a11y.openedContent": "Le contenu « @title » a été ouvert."
+  }
+}
