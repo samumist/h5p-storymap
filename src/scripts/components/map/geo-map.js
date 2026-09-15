@@ -189,8 +189,17 @@ export default class GeoMap {
     // supplies its own `attribution` string which Leaflet collects and
     // displays in the bottom-right corner — required by OSM, CartoDB and
     // Esri tile usage terms.
-    this.map = L.map(this.dom);
+    // Disable the default attribution control: Leaflet hardcodes a small
+    // Ukrainian flag SVG (variable literally named `ukrainianFlag` in the
+    // source) as the prefix of its attribution control, which is unwanted
+    // for a Chinese context. Add a custom control with prefix: false so
+    // the data attribution (e.g. "© 高德地图") still shows.
+    this.map = L.map(this.dom, {
+      attributionControl: false,
+    });
     this.setView(this.params.coordinates, this.params.zoomLevel);
+
+    L.control.attribution({ prefix: false }).addTo(this.map);
 
     this.map.on('movestart', () => {
       this.waypoints.forEach((waypoint) => {
