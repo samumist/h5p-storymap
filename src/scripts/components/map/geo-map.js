@@ -108,9 +108,11 @@ const MAP_SERVICES = {
     maxZoom: 17,
   }),
   // Amap (高德地图) tile services for users in mainland China.
-  // style=6 is the vector (city) basemap; style=7 is the satellite imagery.
-  // Tiles are served in GCJ-02 coordinates, so user-supplied waypoints need to
-  // be converted from WGS-84 to align correctly.
+  // style=6 is the vector basemap (with road network and labels).
+  // style=8 is the satellite imagery layer. style=7 is another vector layer
+  // without road network, which we deliberately do not expose.
+  // Tiles are served in GCJ-02 coordinates, so user-supplied waypoints need
+  // to be converted from WGS-84 to align correctly.
   amap: buildMapService({
     urlTemplate:
       'https://webst01.is.autonavi.com/appmaptile?style=6&x={x}&y={y}&z={z}',
@@ -119,7 +121,7 @@ const MAP_SERVICES = {
   }),
   amapSatellite: buildMapService({
     urlTemplate:
-      'https://webst01.is.autonavi.com/appmaptile?style=7&x={x}&y={y}&z={z}',
+      'https://webst01.is.autonavi.com/appmaptile?style=8&x={x}&y={y}&z={z}',
     attribution: '&copy; <a href="https://www.amap.com/">高德地图</a>',
     maxZoom: 18,
   }),

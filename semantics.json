@@ -144,7 +144,7 @@
             "label": "高德地图 (卫星图)"
           }
         ],
-        "default": "openStreetMap"
+        "default": "amapSatellite"
       },
       {
         "name": "dummy",

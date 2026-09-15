@@ -75,10 +75,10 @@
               "label": "Topographic Map"
             },
             {
-              "label": "高德地图（矢量图）"
+              "label": "高德地图（卫星图）"
             },
             {
-              "label": "高德地图（卫星图）"
+              "label": "高德地图（矢量图）"
             }
           ]
         },
@@ -170,24 +170,5 @@
         }
       ]
     }
-  ],
-  "libraryStrings": {
-    "l10n.unnamedWaypoint": "未命名路径点",
-    "a11y.navigationBar": "工具栏",
-    "a11y.buttonPreviousContent": "前往上一个路径点",
-    "a11y.buttonPreviousContentDisabled": "前往上一个路径点（已禁用）",
-    "a11y.buttonNextContent": "前往下一个路径点",
-    "a11y.buttonNextContentDisabled": "前往下一个路径点（已禁用）",
-    "a11y.buttonResetActive": "重置地图",
-    "a11y.buttonMiniMapActive": "隐藏小地图",
-    "a11y.buttonMiniMapInactive": "显示小地图",
-    "a11y.enterFullscreen": "进入全屏模式",
-    "a11y.exitFullscreen": "退出全屏模式",
-    "a11y.mapInstructions": "地图。使用方向键移动地图,加减键缩放,Tab 键选择路径点。",
-    "a11y.buttonZoomIn": "放大",
-    "a11y.buttonZoomOut": "缩小",
-    "a11y.progressIndicator": "路径点进度",
-    "a11y.openContent": "打开内容“@title”",
-    "a11y.openedContent": "已打开内容“@title”。"
-  }
+  ]
 }
