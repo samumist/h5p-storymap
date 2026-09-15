@@ -54,6 +54,7 @@
       "fields": [
         {
           "label": "Map style",
+          "description": "Amap (高德地图) tiles work best inside mainland China. Waypoint coordinates are assumed to be WGS-84 and will be offset to GCJ-02 only when an Amap style is chosen.",
           "options": [
             {
               "label": "National Geographic World Map"
@@ -72,6 +73,12 @@
             },
             {
               "label": "Topographic Map"
+            },
+            {
+              "label": "高德地图 (矢量图)"
+            },
+            {
+              "label": "高德地图 (卫星图)"
             }
           ]
         },
@@ -146,6 +153,10 @@
         {
           "label": "Zoom out",
           "default": "Zoom out"
+        },
+        {
+          "label": "Progress indicator",
+          "default": "Waypoint progress"
         },
         {
           "label": "Open content",
