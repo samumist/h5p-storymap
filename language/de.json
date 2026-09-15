@@ -54,6 +54,7 @@
       "fields": [
         {
           "label": "Kartenstil",
+          "description": "Amap-(高德地图)-Kacheln funktionieren in Festlandchina am besten. Wegpunktkoordinaten werden als WGS-84 angenommen und nur dann ins GCJ-02-System verschoben, wenn ein Amap-Kartenstil gewählt ist.",
           "options": [
             {
               "label": "National Geographic World Map"
@@ -72,6 +73,12 @@
             },
             {
               "label": "Topographische Karte"
+            },
+            {
+              "label": "高德地图 (Vektorkarte)"
+            },
+            {
+              "label": "高德地图 (Satellit)"
             }
           ]
         },
@@ -146,6 +153,10 @@
         {
           "label": "Herauszoomen",
           "default": "Herauszoomen"
+        },
+        {
+          "label": "Fortschrittsanzeige",
+          "default": "Wegpunkt-Fortschritt"
         },
         {
           "label": "Inhalt öffnen",
