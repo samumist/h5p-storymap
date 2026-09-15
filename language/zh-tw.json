@@ -1,0 +1,111 @@
+{
+  "semantics": [
+    {
+      "label": "編輯器",
+      "fields": [
+        {
+          "label": "路徑點",
+          "entity": "路徑點",
+          "field": {
+            "label": "路徑點",
+            "fields": [
+              { "label": "編號" },
+              { "label": "緯度" },
+              { "label": "經度" },
+              { "label": "標題" },
+              {
+                "label": "內容",
+                "entity": "內容",
+                "widgets": [
+                  { "label": "預設" }
+                ],
+                "field": {
+                  "label": "內容",
+                  "fields": [
+                    { "label": "內容項目" },
+                    { "label": "佔位" }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "label": "預設縮放層級"
+        }
+      ]
+    },
+    {
+      "label": "外觀設定",
+      "fields": [
+        {
+          "label": "地圖樣式",
+          "description": "高德地圖瓦片在中國大陸使用效果最佳。路徑點座標預設為 WGS-84 座標系,選用高德樣式時會自動偏移到 GCJ-02 火星座標系。",
+          "options": [
+            { "label": "National Geographic World Map" },
+            { "label": "OpenStreetMap" },
+            { "label": "OpenStreetMap（無標註）" },
+            { "label": "OpenTopoMap" },
+            { "label": "Physical Map（無標註）" },
+            { "label": "Topographic Map" },
+            { "label": "高德地圖（向量圖）" },
+            { "label": "高德地圖（衛星圖）" }
+          ]
+        },
+        { "label": "佔位" }
+      ]
+    },
+    {
+      "label": "行為設定",
+      "fields": [
+        {
+          "label": "向使用者顯示路徑點之間的連線",
+          "description": "請注意:無論是否開啟此選項,編輯器中仍會顯示連線。"
+        },
+        {
+          "label": "允許使用者使用小地圖"
+        }
+      ]
+    },
+    {
+      "label": "無障礙文字",
+      "fields": [
+        { "label": "工具列", "default": "工具列。" },
+        { "label": "前往上一個路徑點", "default": "前往上一個路徑點" },
+        { "label": "前往上一個路徑點（已停用）", "default": "前往上一個路徑點（已停用）" },
+        { "label": "前往下一個路徑點", "default": "前往下一個路徑點" },
+        { "label": "前往下一個路徑點（已停用）", "default": "前往下一個路徑點（已停用）" },
+        { "label": "重設地圖", "default": "重設地圖" },
+        { "label": "隱藏小地圖", "default": "隱藏小地圖" },
+        { "label": "顯示小地圖", "default": "顯示小地圖" },
+        { "label": "進入全螢幕", "default": "進入全螢幕模式" },
+        { "label": "退出全螢幕", "default": "退出全螢幕模式" },
+        { "label": "地圖操作說明", "default": "地圖。使用方向鍵移動地圖,加减鍵縮放,Tab 鍵選擇路徑點。" },
+        { "label": "放大", "default": "放大" },
+        { "label": "縮小", "default": "縮小" },
+        { "label": "進度指示器", "default": "路徑點進度" },
+        { "label": "開啟內容", "description": "@title 為佔位符,會被替換為對應路徑點的標題。", "default": "開啟內容「@title」" },
+        { "label": "已開啟內容", "description": "@title 為佔位符,會被替換為對應路徑點的標題。", "default": "已開啟內容「@title」。" }
+      ]
+    }
+  ],
+  "libraryStrings": {
+    "l10n.unnamedWaypoint": "未命名路徑點",
+    "a11y.navigationBar": "工具列",
+    "a11y.buttonPreviousContent": "前往上一個路徑點",
+    "a11y.buttonPreviousContentDisabled": "前往上一個路徑點（已停用）",
+    "a11y.buttonNextContent": "前往下一個路徑點",
+    "a11y.buttonNextContentDisabled": "前往下一個路徑點（已停用）",
+    "a11y.buttonResetActive": "重設地圖",
+    "a11y.buttonMiniMapActive": "隱藏小地圖",
+    "a11y.buttonMiniMapInactive": "顯示小地圖",
+    "a11y.enterFullscreen": "進入全螢幕模式",
+    "a11y.exitFullscreen": "退出全螢幕模式",
+    "a11y.mapInstructions": "地圖。使用方向鍵移動地圖,加减鍵縮放,Tab 鍵選擇路徑點。",
+    "a11y.buttonZoomIn": "放大",
+    "a11y.buttonZoomOut": "縮小",
+    "a11y.progressIndicator": "路徑點進度",
+    "a11y.openContent": "開啟內容「@title」",
+    "a11y.openedContent": "已開啟內容「@title」。"
+  }
+}
