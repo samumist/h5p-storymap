@@ -1,0 +1,193 @@
+{
+  "semantics": [
+    {
+      "label": "编辑器",
+      "fields": [
+        {
+          "label": "路径点",
+          "entity": "路径点",
+          "field": {
+            "label": "路径点",
+            "fields": [
+              {
+                "label": "编号"
+              },
+              {
+                "label": "纬度"
+              },
+              {
+                "label": "经度"
+              },
+              {
+                "label": "标题"
+              },
+              {
+                "label": "内容",
+                "entity": "内容",
+                "widgets": [
+                  {
+                    "label": "默认"
+                  }
+                ],
+                "field": {
+                  "label": "内容",
+                  "fields": [
+                    {
+                      "label": "内容项"
+                    },
+                    {
+                      "label": "占位"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "label": "默认缩放级别"
+        }
+      ]
+    },
+    {
+      "label": "外观设置",
+      "fields": [
+        {
+          "label": "地图样式",
+          "description": "高德地图瓦片在中国大陆使用效果最佳。路径点坐标默认为 WGS-84 坐标系,选用高德样式时会自动偏移到 GCJ-02 火星坐标系。",
+          "options": [
+            {
+              "label": "National Geographic World Map"
+            },
+            {
+              "label": "OpenStreetMap"
+            },
+            {
+              "label": "OpenStreetMap（无标注）"
+            },
+            {
+              "label": "OpenTopoMap"
+            },
+            {
+              "label": "Physical Map（无标注）"
+            },
+            {
+              "label": "Topographic Map"
+            },
+            {
+              "label": "高德地图（矢量图）"
+            },
+            {
+              "label": "高德地图（卫星图）"
+            }
+          ]
+        },
+        {
+          "label": "占位"
+        }
+      ]
+    },
+    {
+      "label": "行为设置",
+      "fields": [
+        {
+          "label": "向用户显示路径点之间的连线",
+          "description": "请注意:无论是否开启此项,编辑器中仍会显示连线。"
+        },
+        {
+          "label": "允许用户使用小地图"
+        }
+      ]
+    },
+    {
+      "label": "无障碍文本",
+      "fields": [
+        {
+          "label": "工具栏",
+          "default": "工具栏。"
+        },
+        {
+          "label": "前往上一个路径点",
+          "default": "前往上一个路径点"
+        },
+        {
+          "label": "前往上一个路径点（已禁用）",
+          "default": "前往上一个路径点（已禁用）"
+        },
+        {
+          "label": "前往下一个路径点",
+          "default": "前往下一个路径点"
+        },
+        {
+          "label": "前往下一个路径点（已禁用）",
+          "default": "前往下一个路径点（已禁用）"
+        },
+        {
+          "label": "重置地图",
+          "default": "重置地图"
+        },
+        {
+          "label": "隐藏小地图",
+          "default": "隐藏小地图"
+        },
+        {
+          "label": "显示小地图",
+          "default": "显示小地图"
+        },
+        {
+          "label": "进入全屏",
+          "default": "进入全屏模式"
+        },
+        {
+          "label": "退出全屏",
+          "default": "退出全屏模式"
+        },
+        {
+          "label": "地图操作说明",
+          "default": "地图。使用方向键移动地图,加减键缩放,Tab 键选择路径点。"
+        },
+        {
+          "label": "放大",
+          "default": "放大"
+        },
+        {
+          "label": "缩小",
+          "default": "缩小"
+        },
+        {
+          "label": "进度指示器",
+          "default": "路径点进度"
+        },
+        {
+          "label": "打开内容",
+          "description": "@title 为占位符,会被替换为对应路径点的标题。",
+          "default": "打开内容“@title”"
+        },
+        {
+          "label": "已打开内容",
+          "description": "@title 为占位符,会被替换为对应路径点的标题。",
+          "default": "已打开内容“@title”。"
+        }
+      ]
+    }
+  ],
+  "libraryStrings": {
+    "l10n.unnamedWaypoint": "未命名路径点",
+    "a11y.navigationBar": "工具栏",
+    "a11y.buttonPreviousContent": "前往上一个路径点",
+    "a11y.buttonPreviousContentDisabled": "前往上一个路径点（已禁用）",
+    "a11y.buttonNextContent": "前往下一个路径点",
+    "a11y.buttonNextContentDisabled": "前往下一个路径点（已禁用）",
+    "a11y.buttonResetActive": "重置地图",
+    "a11y.buttonMiniMapActive": "隐藏小地图",
+    "a11y.buttonMiniMapInactive": "显示小地图",
+    "a11y.enterFullscreen": "进入全屏模式",
+    "a11y.exitFullscreen": "退出全屏模式",
+    "a11y.mapInstructions": "地图。使用方向键移动地图,加减键缩放,Tab 键选择路径点。",
+    "a11y.buttonZoomIn": "放大",
+    "a11y.buttonZoomOut": "缩小",
+    "a11y.progressIndicator": "路径点进度",
+    "a11y.openContent": "打开内容“@title”",
+    "a11y.openedContent": "已打开内容“@title”。"
+  }
+}
