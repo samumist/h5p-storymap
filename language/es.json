@@ -85,7 +85,8 @@
         { "label": "Alejar", "default": "Alejar" },
         { "label": "Indicador de progreso", "default": "Progreso de los puntos de ruta" },
         { "label": "Abrir contenido", "description": "@title es un marcador de posición y se sustituirá por el título del punto de ruta correspondiente.", "default": "Abrir el contenido «@title»" },
-        { "label": "Contenido abierto", "description": "@title es un marcador de posición y se sustituirá por el título del punto de ruta correspondiente.", "default": "Se abrió el contenido «@title»." }
+        { "label": "Contenido abierto", "description": "@title es un marcador de posición y se sustituirá por el título del punto de ruta correspondiente.", "default": "Se abrió el contenido «@title»." },
+        { "label": "Cerrar contenido", "default": "Cerrar contenido" }
       ]
     }
   ],
@@ -106,6 +107,7 @@
     "a11y.buttonZoomOut": "Alejar",
     "a11y.progressIndicator": "Progreso de los puntos de ruta",
     "a11y.openContent": "Abrir el contenido «@title»",
-    "a11y.openedContent": "Se abrió el contenido «@title»."
+    "a11y.openedContent": "Se abrió el contenido «@title».",
+    "a11y.closeContent": "Cerrar contenido"
   }
 }

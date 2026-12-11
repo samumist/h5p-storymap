@@ -85,7 +85,8 @@
         { "label": "ズームアウト", "default": "ズームアウト" },
         { "label": "進捗インジケーター", "default": "ウェイポイントの進捗" },
         { "label": "コンテンツを開く", "description": "@title はプレースホルダーであり、対応するウェイポイントのタイトルに置き換えられます。", "default": "コンテンツ「@title」を開く" },
-        { "label": "コンテンツが開かれました", "description": "@title はプレースホルダーであり、対応するウェイポイントのタイトルに置き換えられます。", "default": "コンテンツ「@title」が開かれました。" }
+        { "label": "コンテンツが開かれました", "description": "@title はプレースホルダーであり、対応するウェイポイントのタイトルに置き換えられます。", "default": "コンテンツ「@title」が開かれました。" },
+        { "label": "コンテンツを閉じる", "default": "コンテンツを閉じる" }
       ]
     }
   ],
@@ -106,6 +107,7 @@
     "a11y.buttonZoomOut": "ズームアウト",
     "a11y.progressIndicator": "ウェイポイントの進捗",
     "a11y.openContent": "コンテンツ「@title」を開く",
-    "a11y.openedContent": "コンテンツ「@title」が開かれました。"
+    "a11y.openedContent": "コンテンツ「@title」が開かれました。",
+    "a11y.closeContent": "コンテンツを閉じる"
   }
 }

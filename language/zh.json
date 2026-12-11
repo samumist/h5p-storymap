@@ -167,6 +167,10 @@
           "label": "已打开内容",
           "description": "@title 为占位符,会被替换为对应路径点的标题。",
           "default": "已打开内容“@title”。"
+        },
+        {
+          "label": "关闭内容",
+          "default": "关闭内容"
         }
       ]
     }

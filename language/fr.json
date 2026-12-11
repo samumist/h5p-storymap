@@ -85,7 +85,8 @@
         { "label": "Dézoomer", "default": "Dézoomer" },
         { "label": "Indicateur de progression", "default": "Progression des points de passage" },
         { "label": "Ouvrir le contenu", "description": "@title est un espace réservé et sera remplacé par le titre du point de passage correspondant.", "default": "Ouvrir le contenu « @title »" },
-        { "label": "Contenu ouvert", "description": "@title est un espace réservé et sera remplacé par le titre du point de passage correspondant.", "default": "Le contenu « @title » a été ouvert." }
+        { "label": "Contenu ouvert", "description": "@title est un espace réservé et sera remplacé par le titre du point de passage correspondant.", "default": "Le contenu « @title » a été ouvert." },
+        { "label": "Fermer le contenu", "default": "Fermer le contenu" }
       ]
     }
   ],
@@ -106,6 +107,7 @@
     "a11y.buttonZoomOut": "Dézoomer",
     "a11y.progressIndicator": "Progression des points de passage",
     "a11y.openContent": "Ouvrir le contenu « @title »",
-    "a11y.openedContent": "Le contenu « @title » a été ouvert."
+    "a11y.openedContent": "Le contenu « @title » a été ouvert.",
+    "a11y.closeContent": "Fermer le contenu"
   }
 }
