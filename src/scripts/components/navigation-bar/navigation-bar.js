@@ -280,18 +280,6 @@ export default class NavigationBar {
   }
 
   /**
-   * Get full height.
-   * @returns {number} Full height in px.
-   */
-  getFullHeight() {
-    const styles = window.getComputedStyle(this.dom);
-    const margin = parseFloat(styles.getPropertyValue('margin-top')) +
-      parseFloat(styles.getPropertyValue('margin-bottom'));
-
-    return Math.ceil(this.dom.offsetHeight + margin);
-  }
-
-  /**
    * Handle key down.
    * @param {KeyboardEvent} event Keyboard event.
    */
@@ -433,7 +421,10 @@ export default class NavigationBar {
     }
 
     this.progressIndicator.update({
-      now: params.now, min: params.min, max: params.max, text: params.text,
+      now: params.now,
+      min: params.min,
+      max: params.max,
+      text: params.text,
     });
   }
 
